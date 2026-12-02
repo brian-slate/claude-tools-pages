@@ -1,0 +1,1 @@
+Public home page and privacy policy for the Claude tools Google sign-in, served at https://claude-tools.slate-net.com/ . Generated from tools/google-app-pages in brian-slate/claude-tools (private); edit there, not here.
